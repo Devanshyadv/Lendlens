@@ -1,0 +1,6 @@
+rule_id,rule_name,finding_type,row_numbers,field_name,transaction_date,reference_number,related_reference_number,description,debit,credit,expected_balance,actual_balance,difference,finding_details
+ST002,Exact Duplicate References,DUPLICATE_REFERENCE,"1, 2",,,TXN000001,,,,,,,,Reference appears 2 times.
+ST004,Balance Reconciliation,BALANCE_MISMATCH,1,,,,,,100.0,2853.01,27753.01,27853.01,100.0,Previous balance: 25000.0
+ST004,Balance Reconciliation,BALANCE_MISMATCH,2,,,,,,75000.0,0.0,-47146.99,22786.6,69933.59,Previous balance: 27853.01
+ST005,Debit/Credit Validation,INVALID_DEBIT_CREDIT,1,,,,,,100.0,2853.01,,,,BOTH_DEBIT_AND_CREDIT_POSITIVE
+ST007,Large Debit Detection,LARGE_DEBIT,2,,2026-01-06,TXN000001,,ATM withdrawal,75000.0,,,,,Debit exceeds threshold by 60000.0.

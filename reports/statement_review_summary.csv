@@ -1,0 +1,9 @@
+rule_id,rule_name,status,finding_count,details
+ST001,Schema Validation,PASS,0,All required columns and values are valid.
+ST002,Exact Duplicate References,REVIEW,1,2 duplicate transaction rows.
+ST003,Near-Duplicate References,PASS,0,No near-duplicate reference pairs detected.
+ST004,Balance Reconciliation,REVIEW,2,2 balance mismatches detected.
+ST005,Debit/Credit Validation,REVIEW,1,1 invalid transactions and 1 total issues.
+ST006,Transaction Velocity,PASS,0,0 unusual days; 0 transactions involved.
+ST007,Large Debit Detection,REVIEW,1,1 large-debit candidates detected.
+ST008,Recurring Credit Detection,PASS,0,0 recurring-credit candidate groups detected.

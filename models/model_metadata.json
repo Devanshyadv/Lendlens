@@ -1,0 +1,26 @@
+{
+    "project": "LendLens",
+    "model_name": "Logistic Regression",
+    "dataset": "Home Credit Default Risk",
+    "target": "TARGET",
+    "threshold": 0.13883304222255546,
+    "threshold_metric": "F1",
+    "threshold_selection": "Validation dataset",
+    "calibration": "None",
+    "random_state": 42,
+    "test_metrics": {
+        "Accuracy": 0.8288854683807748,
+        "Precision": 0.2213607806442989,
+        "Recall": 0.4446831364124597,
+        "F1": 0.2955823293172691,
+        "ROC_AUC": 0.7471052273144142,
+        "PR_AUC": 0.22547816723292835,
+        "Brier_Score": 0.06858247694919362,
+        "Log_Loss": 0.2495500016534479
+    },
+    "limitations": [
+        "Educational portfolio project",
+        "Not intended for automatic lending decisions",
+        "Home Credit data is not Indian or Finnable customer data"
+    ]
+}
